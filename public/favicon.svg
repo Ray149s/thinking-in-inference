@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#7e22ce"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="42" fill="#0a0a0a"/>
+  <!-- skill tree nodes -->
+  <circle cx="100" cy="50" r="14" fill="url(#g)"/>
+  <circle cx="60" cy="105" r="12" fill="url(#g)"/>
+  <circle cx="140" cy="105" r="12" fill="url(#g)"/>
+  <circle cx="45" cy="155" r="10" fill="url(#g)" opacity="0.6"/>
+  <circle cx="100" cy="155" r="10" fill="url(#g)" opacity="0.6"/>
+  <circle cx="155" cy="155" r="10" fill="url(#g)" opacity="0.6"/>
+  <!-- connections -->
+  <path d="M100 65 L60 92 M100 65 L140 92 M60 117 L45 145 M60 117 L100 145 M140 117 L100 145 M140 117 L155 145" stroke="url(#g)" stroke-width="4" stroke-linecap="round" fill="none"/>
+</svg>
